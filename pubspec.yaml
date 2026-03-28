@@ -1,0 +1,39 @@
+name: mini_taskhub
+description: "Mini TaskHub - Personal Task Tracker with DayTask UI"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.8.4
+  provider: ^6.1.2
+  google_sign_in: ^6.2.2
+  google_fonts: ^6.2.1
+  iconsax_flutter: ^1.0.0+1
+  intl: ^0.19.0
+  cached_network_image: ^3.4.1
+  flutter_screenutil: ^5.9.3
+  shared_preferences: ^2.5.5
+  image_picker: ^1.1.2
+  app_links: ^6.4.0
+  confetti: ^0.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: PilatExtended
+      fonts:
+        - asset: assets/font/PilatExtended-DemiBold.ttf
+          weight: 600

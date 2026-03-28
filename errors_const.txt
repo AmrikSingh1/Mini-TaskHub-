@@ -1,0 +1,23 @@
+Analyzing mini_taskhub...                                       
+
+   info • The private field _addedMembers could be 'final' • lib/screens/create_task_screen.dart:37:17 • prefer_final_fields
+   info • The private field _works could be 'final' • lib/screens/create_task_screen.dart:43:16 • prefer_final_fields
+warning • Unused import: 'package:mini_taskhub/screens/create_task_screen.dart' • lib/screens/home_screen.dart:7:8 • unused_import
+  error • Invalid constant value • lib/screens/login_screen.dart:282:38 • invalid_constant
+  error • The values in a const list literal must be constants • lib/screens/login_screen.dart:282:38 • non_constant_list_element
+  error • Invalid constant value • lib/screens/messages_screen.dart:278:30 • invalid_constant
+  error • Invalid constant value • lib/screens/signup_screen.dart:290:38 • invalid_constant
+  error • The values in a const list literal must be constants • lib/screens/signup_screen.dart:290:38 • non_constant_list_element
+warning • The value of the local variable 'size' isn't used • lib/screens/splash_screen.dart:13:11 • unused_local_variable
+  error • Invalid constant value • lib/screens/splash_screen.dart:59:47 • invalid_constant
+  error • The values in a const list literal must be constants • lib/screens/splash_screen.dart:59:47 • non_constant_list_element
+warning • Unused import: 'package:mini_taskhub/screens/create_task_screen.dart' • lib/screens/task_detail_screen.dart:9:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/task_detail_screen.dart:229:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/task_detail_screen.dart:250:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/task_detail_screen.dart:288:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/task_detail_screen.dart:309:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/task_detail_screen.dart:321:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/task_detail_screen.dart:447:59 • deprecated_member_use
+warning • Unused import: 'package:iconsax_flutter/iconsax_flutter.dart' • lib/widgets/bottom_nav_bar.dart:3:8 • unused_import
+warning • Unused import: 'package:iconsax_flutter/iconsax_flutter.dart' • lib/widgets/task_tile.dart:4:8 • unused_import
+
